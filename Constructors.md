@@ -10,5 +10,5 @@ var tree_object   = d3.layout.phylotree ("#my_container");
 tree_object       = tree_object (newick_string);
 ```
 
-<a name="object" href="#constructors">#</a>phylotree</b>(data, [bootstrap values])
+<a name="object" href="#constructors">#</a><b>phylotree</b>(data, [bootstrap values])
 
