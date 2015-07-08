@@ -6,19 +6,17 @@ phylotree.js uses [semantic versioning](http://semver.org).
 
 Available topics
 
-* [Constructors](phylotree.js-API#constructors) - creating phylotree.js objects 
-* [Layout]
-* [Options]
-* [Element rendering]
-
-q
-
-q
-q
-q
-q
-q
-q
-q
+* [Constructors](#constructors) - creating phylotree.js objects 
+* [Layout](#layout) - functions effecting and affecting tree layout and rendering
+* [Options](#options) - various object-level options that control display, interactivity, etc
+* [Node rendering] - functions controlling how tree nodes (tips and internal nodes) are rendered
+* [Branch rendering] - functions controlling how tree branches are rendered
+* [Event handling] - custom events and handlers
+* [Branch selection] - functions for selecting branches based on various criteria
 
 ##Constructors
+
+* [d3.layout.phylotree] - create an empty tree object
+
+
+##Layout
