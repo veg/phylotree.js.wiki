@@ -11,4 +11,4 @@ Available topics
 * [Options]
 * [Element rendering]
 
-##Constructors
+#Constructors
