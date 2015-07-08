@@ -9,24 +9,43 @@ var newick_string = ((a:0.1,b:0.2)0.9:0.1, c:0.05, d: 0.075);
 d3_phylotree_newick_parser (newick_string);
 
 /* returns 
-[Log] Object (phylotree.js, line 2059)
-error: null
-json: Object
-angle: null
-children: Array[3]
-depth: 0
-id: 6
-name: "root"
-radius: null
-screen_x: 0
-screen_y: 35
-text_align: null
-text_angle: null
-x: 35
-y: 0
-__proto__: Object
-__proto__: Object
-
-*/
-
+{"error": null
+ "json" : {
+    "name": "root",
+    "children": [
+        {
+            "name": "0.9",
+            "original_child_order": 1,
+            "children": [
+                {
+                    "name": "a",
+                    "original_child_order": 1,
+                    "attribute": "0.1",
+                    "annotation": ""
+                },
+                {
+                    "name": "b",
+                    "original_child_order": 2,
+                    "attribute": "0.2",
+                    "annotation": ""
+                }
+            ],
+            "attribute": "0.1",
+            "annotation": ""
+        },
+        {
+            "name": "c",
+            "original_child_order": 2,
+            "attribute": "0.05",
+            "annotation": ""
+        },
+        {
+            "name": "d",
+            "original_child_order": 3,
+            "attribute": " 0.075",
+            "annotation": ""
+        }
+    ]
+ }
+}
 ```
