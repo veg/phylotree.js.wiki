@@ -6,6 +6,6 @@ Create a phylogenetic tree viewer with default settings (which can be modified b
 Returns a `phylotree` function (object) which is then instantiated with tree data (e.g. through Newick string). 
 
 ```
-var tree_object   = d3.layout.phylotree ("#my_container");
+var tree_template   = d3.layout.phylotree ("#my_container");
 var tree_object   = tree_template (newick_string);
 ```
