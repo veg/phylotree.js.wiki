@@ -52,3 +52,35 @@ yields
  }
 }
 ```
+
+whereas, calling 
+
+```
+d3_phylotree_newick_parser (newick_string, true);
+```
+
+modifies the entry for the only non-root internal node to
+
+```
+{
+    "name": null,
+    "original_child_order": 1,
+    "children": [
+        {
+            "name": "a",
+            "original_child_order": 1,
+            "attribute": "0.1",
+            "annotation": ""
+        },
+        {
+            "name": "b",
+            "original_child_order": 2,
+            "attribute": "0.2",
+            "annotation": ""
+        }
+    ],
+    "bootstrap_values": "0.9",
+    "attribute": "0.1",
+    "annotation": ""
+},
+```
