@@ -8,10 +8,19 @@ Returns an object with two fields:
 * *error* : null if parsing was successful, otherwise a description of the error
 * *json* : an hierarchical representation of the tree object (see below) if successfully parsed, otherwise null.
 
-***Examples***.
+The `json` key is instantiated with `node` objects that are expected to have the following keys (see below)
+
+* *name* - the name of the node
+* *original_child_oder* - the order (left-to-right) in which this node appeared in its parents children list
+* *children* - null for leafs, otherwise an array of `node` objects
+* [*bootstrap_values*] - if available, bootstrap (or other) support for the node/split/branch
+* [*attribute*] - if available, the value following the ':' in the Newick string; usually a branch length
+* *annotation* - any string included in [] following the node definition (see example below).
+
+***Examples***
 
 ```
-var newick_string = ((a:0.1,b:0.2)0.9:0.1, c:0.05, d:0.075);
+var newick_string = ((a:0.1[color=red],b:0.2)0.9:0.1, c:0.05, d:0.075);
 d3_phylotree_newick_parser (newick_string);
 ```
 
@@ -30,7 +39,7 @@ yields
                     "name": "a",
                     "original_child_order": 1,
                     "attribute": "0.1",
-                    "annotation": ""
+                    "annotation": "color=red"
                 },
                 {
                     "name": "b",
