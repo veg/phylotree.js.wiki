@@ -6,7 +6,7 @@ phylotree.js uses [semantic versioning](http://semver.org).
 
 Available topics
 
-* [Constructors](#constructors) - creating phylotree.js objects 
+* [Constructors](phylotree.js-API#constructors) - creating phylotree.js objects 
 * [Layout]
 * [Options]
 * [Element rendering]
