@@ -7,8 +7,16 @@ Returns a `phylotree` function (object) which is then instantiated with tree dat
 
 ```
 var tree_object   = d3.layout.phylotree ("#my_container");
+... apply settings ...
 tree_object       = tree_object (newick_string);
 ```
 
 <a name="object" href="#constructors">#</a><b>phylotree</b>(data, [bootstrap values])
 
+Instantiate a tree object: build the tree structure and lay it out to screen coordinates (but do not render yet), using current settings.
+
+If *data* is a string, calls an internal Newick string parser [d3_phylotree_newick_parser][internals#d3_phylotree_newick_parser] to convert the string to an hierarchical object consumed by [d3.layout.hierarchy](https://github.com/mbostock/d3/wiki/Hierarchy-Layout#hierarchy), with default accessor functions. For example, the tree string
+
+```(
+
+Returns the instantiated `phylotree` object.
