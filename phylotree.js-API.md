@@ -16,7 +16,8 @@ Available topics
 
 ##Constructors
 
-* [d3.layout.phylotree](constructors#constructor) - create an empty tree object
+* [d3.layout.phylotree](constructors#template) - create an empty tree object.
+* [phylotree](constructors#object) - an object representing the phylogenetic tree.
 
 
 ##Layout
