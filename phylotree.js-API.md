@@ -16,7 +16,7 @@ Available topics
 
 ##Constructors
 
-* [d3.layout.phylotree] - create an empty tree object
+* [d3.layout.phylotree](constructors#d3.layout.phylotree) - create an empty tree object
 
 
 ##Layout
