@@ -8,6 +8,8 @@ Returns an object with two fields:
 * *error* : null if parsing was successful, otherwise a description of the error
 * *json* : an hierarchical representation of the tree object (see below) if successfully parsed, otherwise null.
 
+***Examples***.
+
 ```
 var newick_string = ((a:0.1,b:0.2)0.9:0.1, c:0.05, d:0.075);
 d3_phylotree_newick_parser (newick_string);
