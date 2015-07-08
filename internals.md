@@ -7,8 +7,11 @@ Converts a Newick tree string into an hierarchical object suitable for consumpti
 ```
 var newick_string = ((a:0.1,b:0.2)0.9:0.1, c:0.05, d:0.075);
 d3_phylotree_newick_parser (newick_string);
+```
 
-/* returns 
+yields
+
+```
 {"error": null
  "json" : {
     "name": "root",
