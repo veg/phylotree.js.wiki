@@ -5,7 +5,7 @@ Supporting ("internal") functions used by phylotree.js, some of which are access
 Converts a Newick tree string into an hierarchical object suitable for consumption by phylotree.js. If specified and truthy, *bootstrap* instructs `d3_phylotree_newick_parser` to treat internal node names as bootstrap support values. 
 
 ```
-var newick_string = ((a:0.1,b:0.2)0.9:0.1, c:0.05, d: 0.075);
+var newick_string = ((a:0.1,b:0.2)0.9:0.1, c:0.05, d:0.075);
 d3_phylotree_newick_parser (newick_string);
 
 /* returns 
@@ -42,7 +42,7 @@ d3_phylotree_newick_parser (newick_string);
         {
             "name": "d",
             "original_child_order": 3,
-            "attribute": " 0.075",
+            "attribute": "0.075",
             "annotation": ""
         }
     ]
