@@ -14,10 +14,10 @@ Available topics
 * [Event handling] - custom events and handlers
 * [Branch selection] - functions for selecting branches based on various criteria
 
-##Constructors
+##Core
 
-* [d3.layout.phylotree](constructors#template) - create an empty tree object.
-* [phylotree](constructors#object) - an object representing the phylogenetic tree.
+* [d3.layout.phylotree](core#template) - create an empty tree object.
+* [phylotree](core#object) - an object representing the phylogenetic tree.
 
 
 ##Layout
