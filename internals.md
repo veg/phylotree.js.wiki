@@ -8,7 +8,7 @@ Returns an object with two fields:
 * *error* : null if parsing was successful, otherwise a description of the error
 * *json* : an hierarchical representation of the tree object (see below) if successfully parsed, otherwise null.
 
-The `json` key is instantiated with `node` objects that are expected to have the following keys (see below)
+The `json` key is instantiated with (node)[internal#node] objects that will be populated with the following keys (also see examples below)
 
 * *name* - the name of the node
 * *original_child_oder* - the order (left-to-right) in which this node appeared in its parents children list
