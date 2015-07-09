@@ -15,7 +15,7 @@ tree_object       = tree_object (newick_string);
 
 Instantiate a tree object: build the tree structure and lay it out to screen coordinates (but do not render yet), using current settings.
 
-If *data* is a string, calls an internal Newick string parser [d3_phylotree_newick_parser](internals#d3_phylotree_newick_parser) to convert the string to an hierarchical object consumed by [d3.layout.hierarchy](https://github.com/mbostock/d3/wiki/Hierarchy-Layout#hierarchy), with default accessor functions. If *data* is not a string, it is expected to be an object compatible having the same format as that produced by [d3_phylotree_newick_parser](internals#d3_phylotree_newick_parser). 
+If *data* is a string, calls an internal Newick string parser [d3_phylotree_newick_parser](internals#d3_phylotree_newick_parser) to convert the string to an hierarchical object consumed by [d3.layout.hierarchy](https://github.com/mbostock/d3/wiki/Hierarchy-Layout#hierarchy), with default accessor functions. If *data* is not a string, it is expected to be an object having the same format as that produced by [d3_phylotree_newick_parser](internals#d3_phylotree_newick_parser). 
 
 When set, *bootstrap* controls how internal node names are interpreted: as names (if false), or bootstrap support values (numeric, if true).
 
