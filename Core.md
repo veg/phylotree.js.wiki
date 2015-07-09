@@ -1,5 +1,6 @@
 > [Wiki](Home)  ▸ [[phylotree.js API]] ▸ **Core**
 
+Functions tasked with creating phylogenetic tree objects, binding them to SVG elements, reading tree data, and accessing object data.
 
 <a name="template" href="#constructors">#</a> d3.layout.<b>phylotree</b>(*[container]*)
 
