@@ -26,7 +26,7 @@ Returns the instantiated `phylotree` object.
 
 <a name="node" href="#">#</a> <b>node</b>
 
-A constituent component of the [[phylotree object|#object]], which represents a node in the phylogenetic tree, together with the incident branch (except for the root node). This is a JavaScript Object with the following keys, of which those shown in *[]* can be missing or null. 
+A constituent component of the [[#object|phylotree object]], which represents a node in the phylogenetic tree, together with the incident branch (except for the root node). This is a JavaScript Object with the following keys, of which those shown in *[]* can be missing or null. 
 
 * *name* - the name of the node (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]).
 * *original_child_oder* - the order (left-to-right) in which this node appeared in its parents children list (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]).
