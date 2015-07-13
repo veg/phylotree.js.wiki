@@ -14,7 +14,7 @@ var tree_object   = d3.layout.phylotree ("#my_container");
 tree_object       = tree_object (newick_string);
 ```
 
-<a name="object" href="Core#object">#</a> <b>phylotree</b>(*data, [bootstrap]*)
+<a id="object" "Core#object">#</a> <b>phylotree</b>(*data, [bootstrap]*)
 
 Instantiate a tree object: build the tree structure and lay it out to screen coordinates (but do not render yet), using current settings.
 
