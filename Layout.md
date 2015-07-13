@@ -10,6 +10,6 @@ Use current coordinates (from the last call to [[placenodes|#placenodes]], or th
 
 If *transitions* is supplied and is truthy, then [d3.transitions](//github.com/mbostock/d3/wiki/Transitions) will be used to animate the change from the previous to the new layout.
 
-<a name="refresh" href="Layout#referesh">#</a> phylotree.<b>refresh </b>()
+<a name="refresh" href="Layout#refresh">#</a> phylotree.<b>refresh </b>()
 
 Useful to redraw the tree object when changing CSS classes associated with its elements (nodes or edges), or if node or edge [[callback|layout#node_styler]] functions have been changed. This function does not recompute node placement, or modify the structure of the tree, it only affects the way existing SVG elements are rendered. 
