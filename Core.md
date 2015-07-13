@@ -34,3 +34,22 @@ A constituent component of the [[phylotree object|core#object]], which represent
 * [*bootstrap_values*] - if available, bootstrap (or other) support for the node/split/branch (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*).
 * [*attribute*] - if available, the value following the ':' in the Newick string; usually a branch length (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*).
 * *annotation* - any string included in [] following the node definition; see an example in [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]] (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*)
+* *angle * - the angle (in radians) of the node in polar coordinates (*radial layout only, set by [[placenodes|Layout#placenodes]]*).
+
+[Log] Object (radial_layout, line 44)
+angle: 6.200511816295645
+annotation: ""
+attribute: "0.166557"
+depth: 5
+id: 68
+name: "ELEPHANT"
+original_child_order: 2
+parent: Object
+radius: 142.65957195950017
+screen_x: 343.6222618092085
+screen_y: 189.66921053762294
+text_align: "start"
+text_angle: 355.2631578947369
+x: 189.66921053762294
+y: 343.6222618092085
+__proto__: Object
