@@ -23,3 +23,14 @@ If *data* is a string, calls an internal Newick string parser [d3_phylotree_newi
 When set, *bootstrap* controls how internal node names are interpreted: as names (if false), or bootstrap support values (numeric, if true).
 
 Returns the instantiated `phylotree` object.
+
+<a name="node" href="#">#</a> <b>node</b>
+
+A constituent component of the [[phylotree object|#object]], which represents a node in the phylogenetic tree, together with the incident branch (except for the root node). This is a JavaScript Object with the following keys, of which those shown in *[]* can be missing or null. 
+
+* *name* - the name of the node (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]).
+* *original_child_oder* - the order (left-to-right) in which this node appeared in its parents children list (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]).
+* *children* - `null` for leafs, otherwise an array of `node` objects (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]).
+* [*bootstrap_values*] - if available, bootstrap (or other) support for the node/split/branch (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]).
+* [*attribute*] - if available, the value following the ':' in the Newick string; usually a branch length (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]).
+* *annotation* - any string included in [] following the node definition; see an example in [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]] (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]])
