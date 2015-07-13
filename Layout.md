@@ -2,7 +2,7 @@ Functions which implement tree layout (mapping to screen coordinates), rendering
 
 <a name="placenodes" href="Layout#placenodes">#</a> phylotree.<b>placenodes</b>()
 
-Run a tree layout algorithm for the current settings and tree state (e.g. collapsed/hidden clades), and populate the fields of [[node|internals#node]] objects with screen coordinates and other rendering attributes. Returns `phylotree`. Note that this function does not refresh the rendering of the corresponding tree object on the screen (see [[update|#update]] and [[refresh||#refresh]]).
+Run a tree layout algorithm for the current settings and tree state (e.g. collapsed/hidden clades), and populate the fields of [[node|internals#node]] objects with screen coordinates and other rendering attributes. Returns `phylotree`. Note that this function does not refresh the rendering of the corresponding tree object on the screen (see [[update|Layout#update]] and [[refresh||Layout#refresh]]).
 
 <a name="update" href="Layout#update">#</a> phylotree.<b>update</b>(*[transitions]*)
 
