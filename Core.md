@@ -42,13 +42,3 @@ A constituent component of the [[phylotree object|core#object]], which represent
 * *screen_y* - the y (top-to-botto,) coordinate of the node SVG object relative to the plotting area (*set by [[update|Layout#update]]*). Top left corner is (0,0). This value is obtained from the *x,y* pair set by [[placenodes|Layout#placenodes]] by calling `phylotree.y_coord`, which is currently not exposed.
 * *[text_align]* - how the text label of the node will be aligned using this mode (e.g. *start* or *end*, *set by [[update|Layout#placenodes]]*).
 * *[text angle]* - the rotation transform for the text label (in degrees, *set by [[update|Layout#placenodes]]*).
- 
-
-
-
-
-text_align: "start"
-text_angle: 355.2631578947369
-x: 189.66921053762294
-y: 343.6222618092085
-__proto__: Object
