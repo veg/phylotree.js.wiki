@@ -34,20 +34,19 @@ A constituent component of the [[phylotree object|core#object]], which represent
 * [*bootstrap_values*] - if available, bootstrap (or other) support for the node/split/branch (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*).
 * [*attribute*] - if available, the value following the ':' in the Newick string; usually a branch length (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*).
 * *annotation* - any string included in [] following the node definition; see an example in [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]] (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*)
-* *angle* - the angle (in radians) of the node in polar coordinates (*radial layout only, set by [[placenodes|Layout#placenodes]]*).
+* *[angle]* - the angle (in radians) of the node in polar coordinates (*radial layout only, set by [[placenodes|Layout#placenodes]]*).
+* *[radius]* - the radial displacement (in pixels) of the node in polar coordinates, relative to the center of the layout (*radial layout only, set by [[placenodes|Layout#placenodes]]*).
+* *depth* - how many branches separate this node from the root (*set by [[placenodes|Layout#placenodes]]*). Depth of the root node is 0.
+* *parent* - reference to the parent node, or `null` for the root (*set by [[placenodes|Layout#placenodes]]*).
+* *screen_x* - the x (left-to-right) coordinate of the node SVG object relative to the plotting area (*set by [[update|Layout#update]]*). Top left corner is (0,0). This value is obtained from the *x,y* pair set by [[placenodes|Layout#placenodes]] by calling `phylotree.x_coord`, which is currently not exposed.
+* *screen_y* - the y (top-to-botto,) coordinate of the node SVG object relative to the plotting area (*set by [[update|Layout#update]]*). Top left corner is (0,0). This value is obtained from the *x,y* pair set by [[placenodes|Layout#placenodes]] by calling `phylotree.y_coord`, which is currently not exposed.
+* *[text_align]* - how the text label of the node will be aligned using this mode (e.g. *start* or *end*, *set by [[update|Layout#placenodes]]*).
+* *[text angle]* - the rotation transform for the text label (in degrees, *set by [[update|Layout#placenodes]]*).
+ 
 
-[Log] Object (radial_layout, line 44)
-angle: 6.200511816295645
-annotation: ""
-attribute: "0.166557"
-depth: 5
-id: 68
-name: "ELEPHANT"
-original_child_order: 2
-parent: Object
-radius: 142.65957195950017
-screen_x: 343.6222618092085
-screen_y: 189.66921053762294
+
+
+
 text_align: "start"
 text_angle: 355.2631578947369
 x: 189.66921053762294
