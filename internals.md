@@ -1,6 +1,6 @@
 Supporting ("internal") functions used by phylotree.js, some of which are accessible (and even essential) for applications.
 
-<a name="template" href="#d3_phylotree_newick_parser">#</a> <b>d3_phylotree_newick_parser</b>(*string, [bootstrap]*)
+<a name="d3_phylotree_newick_parser" href="#d3_phylotree_newick_parser">#</a> <b>d3_phylotree_newick_parser</b>(*string, [bootstrap]*)
 
 Converts a Newick tree string into an hierarchical object suitable for consumption by phylotree.js. If specified and truthy, *bootstrap* instructs `d3_phylotree_newick_parser` to treat internal node names as bootstrap support values.
 Returns an object with two fields:
