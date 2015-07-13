@@ -7,7 +7,7 @@ phylotree.js uses [semantic versioning](http://semver.org).
 Available topics
 
 * [Core](#core) - creating and manipulating phylotree.js objects 
-* [Layout](#layout) - functions effecting and affecting tree layout and rendering
+* [Layout](#Layout) - functions effecting and affecting tree layout and rendering
 * [Options](#options) - various object-level options that control display, interactivity, etc
 * [Node rendering] - functions controlling how tree nodes (tips and internal nodes) are rendered
 * [Branch rendering] - functions controlling how tree branches are rendered
