@@ -34,7 +34,7 @@ A constituent component of the [[phylotree object|core#object]], which represent
 * [*bootstrap_values*] - if available, bootstrap (or other) support for the node/split/branch (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*).
 * [*attribute*] - if available, the value following the ':' in the Newick string; usually a branch length (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*).
 * *annotation* - any string included in [] following the node definition; see an example in [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]] (*set by [[d3_phylotree_newick_parser|internals#d3_phylotree_newick_parser]]*)
-* *angle * - the angle (in radians) of the node in polar coordinates (*radial layout only, set by [[placenodes|Layout#placenodes]] *).
+* *angle * - the angle (in radians) of the node in polar coordinates (*radial layout only, set by [[placenodes|Layout#placenodes]]*).
 
 [Log] Object (radial_layout, line 44)
 angle: 6.200511816295645
