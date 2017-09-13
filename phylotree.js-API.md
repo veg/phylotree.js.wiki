@@ -14,14 +14,14 @@ Available topics
 * [Event handling] - custom events and handlers
 * [Branch selection] - functions for selecting branches based on various criteria
 
-##Core
+## Core
 
 * [d3.layout.phylotree](core#template) - create an empty tree object.
 * [phylotree](core#object) - an object representing the phylogenetic tree.
 * [node](core#node) - an object representing a node in the phylogenetic tree.
 
 
-##Layout
+## Layout
 
 * [phylotree.placenodes](layout#placenodes) - compute tree layout (screen coordinates)
 * [phylotree.update](layout#update) - render the phylotree object using current layout and styles
